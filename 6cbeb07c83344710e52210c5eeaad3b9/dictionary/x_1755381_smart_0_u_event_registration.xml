@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="684ff8bc83344710e52210c5eeaad350" label="u_event_registration" max_length="40" name="x_1755381_smart_0_u_event_registration" type="collection">
+        <element label="u_registration_date" max_length="255" name="u_registration_date" type="glide_date_time"/>
+        <element label="u_event" max_length="32" name="u_event" reference="x_1755381_smart_0_u_events" type="reference"/>
+        <element label="u_team_name" max_length="40" name="u_team_name" type="string"/>
+        <element choice="1" label="u_approval_status" max_length="40" name="u_approval_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+            </choice>
+        </element>
+        <element label="u_student" max_length="32" name="u_student" reference="x_1755381_smart_0_u_student_profile" type="reference"/>
+        <element label="u_approved_by" max_length="32" name="u_approved_by" reference="sys_user" type="reference"/>
+        <element label="u_notes" max_length="40" name="u_notes" type="string"/>
+        <index name="index">
+            <element name="u_approved_by"/>
+        </index>
+        <index name="index2">
+            <element name="u_event"/>
+        </index>
+        <index name="index3">
+            <element name="u_student"/>
+        </index>
+    </element>
+</database>

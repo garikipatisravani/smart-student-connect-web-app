@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">39be747c83344710e52210c5eeaad31f</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"dataSources":[{"allowRealTime":true,"dataCategories":["trend","group","simple"],"filterQuery":"active=true^active=true","id":"42be747c83344710e52210c5eeaad3e7","isDatabaseView":false,"preferredVisualizations":[],"sourceType":"table","tableOrViewName":"x_1755381_smart_0_request"}],"additionalGroupByConfig":[],"allowAdditionalGroupByPerMetric":false,"componentId":"","contextMenuActions":[],"description":"","emptyStateAlignment":"vertical-centered","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateIllustration":"no-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","headingLevel":2,"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showAdditionalGroupBySelector":false,"showFilterIcon":true,"showHeaderSeparator":false,"showHeader":true,"showLoadingIndicator":false,"wrapTitle":false,"parFilter":"","parFilterConfig":[],"allowListPagination":true,"columnLimit":0,"limit":10,"maxCharLimit":4000,"columnPreferenceKey":"","bareBorder":false,"wrapCellContent":"useLineBreaksUserPref","showPersonalization":true,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":true,"showColumnSorting":true,"followFilters":true,"groupByField":"","showLinks":true,"showViewAll":true,"showInlineEditing":true,"table":"x_1755381_smart_0_request","headerTitle":"All Active Tasks","columns":""}</component_props>
+        <h>20</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-09 08:28:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>75be747c83344710e52210c5eeaad330</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="smart student connect" source="x_1755381_smart_0">6cbeb07c83344710e52210c5eeaad3b9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="smart student connect">6cbeb07c83344710e52210c5eeaad3b9</sys_scope>
+        <sys_update_name>par_dashboard_widget_75be747c83344710e52210c5eeaad330</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-09 08:28:51</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>15</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="smart student connect">6cbeb07c83344710e52210c5eeaad3b9</application>
+        <file_path/>
+        <instance_id>f4381583ebefced0c040fddacad0cde8</instance_id>
+        <instance_name>dev279093</instance_name>
+        <name>par_dashboard_widget_75be747c83344710e52210c5eeaad330</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">39be747c83344710e52210c5eeaad31f</canvas><component display_value="List">7ff373544303121093711347efb8f23c</component><component_props>{"dataSources":[{"allowRealTime":true,"dataCategories":["trend","group","simple"],"filterQuery":"active=true^active=true","id":"42be747c83344710e52210c5eeaad3e7","isDatabaseView":false,"preferredVisualizations":[],"sourceType":"table","tableOrViewName":"x_1755381_smart_0_request"}],"additionalGroupByConfig":[],"allowAdditionalGroupByPerMetric":false,"componentId":"","contextMenuActions":[],"description":"","emptyStateAlignment":"vertical-centered","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateIllustration":"no-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","headingLevel":2,"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showAdditionalGroupBySelector":false,"showFilterIcon":true,"showHeaderSeparator":false,"showHeader":true,"showLoadingIndicator":false,"wrapTitle":false,"parFilter":"","parFilterConfig":[],"allowListPagination":true,"columnLimit":0,"limit":10,"maxCharLimit":4000,"columnPreferenceKey":"","bareBorder":false,"wrapCellContent":"useLineBreaksUserPref","showPersonalization":true,"hideDotwalk":false,"showColumnReorder":true,"showColumnGrouping":true,"showColumnResizing":true,"showColumnFiltering":true,"showColumnSorting":true,"followFilters":true,"groupByField":"","showLinks":true,"showViewAll":true,"showInlineEditing":true,"table":"x_1755381_smart_0_request","headerTitle":"All Active Tasks","columns":""}</component_props><h>20</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-09 08:28:50</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>75be747c83344710e52210c5eeaad330</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="smart student connect" source="x_1755381_smart_0">6cbeb07c83344710e52210c5eeaad3b9</sys_package><sys_policy/><sys_scope display_value="smart student connect">6cbeb07c83344710e52210c5eeaad3b9</sys_scope><sys_update_name>par_dashboard_widget_75be747c83344710e52210c5eeaad330</sys_update_name><sys_updated_by>system</sys_updated_by><sys_updated_on>2026-05-09 08:28:51</sys_updated_on><visualization/><w>48</w><widget_props/><x>0</x><y>15</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>-1974053456</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>2cbeb07c83344710e52210c5eeaad3e7</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-05-09 08:28:51</sys_created_on>
+        <sys_id>4abe747c83344710e52210c5eeaad3f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e0bda893d0000001</sys_recorded_at>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-09 08:28:51</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>42be747c7b344710c083b951bc5a0cea</update_guid>
+        <update_guid_history>42be747c7b344710c083b951bc5a0cea:-1974053456,35be747cc4344710b02098770c19a332:-1892007630</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">46be747c83344710e52210c5eeaad3ff</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-05-09 08:28:52</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>9ae9bdfd090a43bca879000393559790</sys_id>
+        <sys_metadata>75be747c83344710e52210c5eeaad330</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="smart student connect" source="x_1755381_smart_0">6cbeb07c83344710e52210c5eeaad3b9</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="smart student connect">6cbeb07c83344710e52210c5eeaad3b9</sys_scope>
+        <sys_scope_delete display_value="">402821e03ffd4b40abad47005a73ab09</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_75be747c83344710e52210c5eeaad330</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_75be747c83344710e52210c5eeaad330">4abe747c83344710e52210c5eeaad3f7</sys_update_version>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-05-09 08:28:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

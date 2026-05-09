@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="702ff4bc83344710e52210c5eeaad30d" label="u_events" max_length="40" name="x_1755381_smart_0_u_events" type="collection">
+        <element label="u_current_count" max_length="255" name="u_current_count" type="integer"/>
+        <element label="u_team_required" max_length="255" name="u_team_required" type="boolean"/>
+        <element label="u_description" max_length="255" name="u_description" type="string_full_utf8"/>
+        <element choice="1" label="u_location" max_length="40" name="u_location" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Choice 1" sequence="0" value="Choice 1"/>
+                <element inactive_on_update="false" label="Choice 2" sequence="1" value="Choice 2"/>
+                <element inactive_on_update="false" label="Choice 3" sequence="2" value="Choice 3"/>
+            </choice>
+        </element>
+        <element label="u_deadline" max_length="255" name="u_deadline" type="glide_date_time"/>
+        <element label="u_event_date" max_length="255" name="u_event_date" type="glide_date_time"/>
+        <element choice="1" label="u_status" max_length="40" name="u_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cancelled" sequence="2" value="cancelled"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Closed" sequence="1" value="closed"/>
+            </choice>
+        </element>
+        <element choice="1" label="u_event_name" max_length="40" name="u_event_name" type="string">
+            <choice/>
+        </element>
+        <element choice="1" label="u_event_type" max_length="40" name="u_event_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Hackathon" sequence="0" value="hackathon"/>
+                <element inactive_on_update="false" label="Sports" sequence="1" value="sports"/>
+                <element inactive_on_update="false" label="Intenship" sequence="3" value="intenship"/>
+                <element inactive_on_update="false" label="Cultural" sequence="2" value="cultural"/>
+            </choice>
+        </element>
+        <element label="u_manager" max_length="32" name="u_manager" reference="sys_user" type="reference"/>
+        <element label="u_max_participants" max_length="255" name="u_max_participants" type="integer"/>
+        <index name="index">
+            <element name="u_manager"/>
+        </index>
+    </element>
+</database>

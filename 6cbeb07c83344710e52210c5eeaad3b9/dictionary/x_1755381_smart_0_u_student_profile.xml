@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="890f70bc83344710e52210c5eeaad32b" label="u_student_profile" max_length="40" name="x_1755381_smart_0_u_student_profile" type="collection">
+        <element label="u_skills" max_length="40" name="u_skills" type="string"/>
+        <element label="u_student_id" max_length="40" name="u_student_id" type="string"/>
+        <element label="u_name" max_length="40" name="u_name" type="string"/>
+        <element label="u_profile_photo" max_length="255" name="u_profile_photo" type="user_image"/>
+        <element label="u_department" max_length="40" name="u_department" type="string"/>
+        <element label="u_year" max_length="255" name="u_year" type="integer"/>
+        <element label="u_email" max_length="40" name="u_email" type="string"/>
+    </element>
+</database>

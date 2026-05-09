@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="476f34fc83344710e52210c5eeaad387" label="u_notifications" max_length="40" name="x_1755381_smart_0_u_notifications" type="collection">
+        <element label="u_message" max_length="255" name="u_message" type="string_full_utf8"/>
+        <element choice="1" label="u_type" max_length="40" name="u_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Event" sequence="0" value="event"/>
+                <element inactive_on_update="false" label="Approval" sequence="2" value="approval"/>
+                <element inactive_on_update="false" label="Regirstration" sequence="1" value="regirstration"/>
+            </choice>
+        </element>
+        <element label="u_is_read" max_length="255" name="u_is_read" type="boolean"/>
+        <element label="u_related_event" max_length="32" name="u_related_event" reference="x_1755381_smart_0_u_events" type="reference"/>
+        <element label="u_recipient" max_length="32" name="u_recipient" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="u_recipient"/>
+        </index>
+        <index name="index2">
+            <element name="u_related_event"/>
+        </index>
+    </element>
+</database>

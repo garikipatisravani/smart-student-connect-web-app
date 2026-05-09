@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c65f30fc83344710e52210c5eeaad3fc" label="u_teams" max_length="40" name="x_1755381_smart_0_u_teams" type="collection">
+        <element choice="1" label="u_status" max_length="40" name="u_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Full" sequence="1" value="full"/>
+                <element inactive_on_update="false" label="Open" sequence="0" value="open"/>
+                <element inactive_on_update="false" label="Closed" sequence="2" value="closed"/>
+            </choice>
+        </element>
+        <element label="u_event" max_length="32" name="u_event" reference="x_1755381_smart_0_u_events" type="reference"/>
+        <element label="u_team_leader" max_length="32" name="u_team_leader" reference="x_1755381_smart_0_u_student_profile" type="reference"/>
+        <element label="u_max_members" max_length="255" name="u_max_members" type="integer"/>
+        <element label="u_current_members" max_length="255" name="u_current_members" type="integer"/>
+        <element label="u_team_name" max_length="40" name="u_team_name" type="string"/>
+        <element label="u_description" max_length="40" name="u_description" type="string"/>
+        <index name="index">
+            <element name="u_event"/>
+        </index>
+        <index name="index2">
+            <element name="u_team_leader"/>
+        </index>
+    </element>
+</database>
